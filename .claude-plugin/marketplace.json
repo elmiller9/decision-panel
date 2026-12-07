@@ -9,7 +9,7 @@
       "name": "decision-panel",
       "source": "./plugins/decision-panel",
       "description": "Evidence-based decision review: independent lens reviewers, an evidence gate, verification over argument, a neutral adjudicator, human sign-off, and outcome retros.",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }
